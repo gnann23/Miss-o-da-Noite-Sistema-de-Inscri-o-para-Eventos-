@@ -1,9 +1,29 @@
-# Tecnologias-para-Internet---Cadastro-de-Produtos-no-Banco-de-Dados-05-11
-
-Uma pequena loja deseja criar uma página em PHP para cadastrar produtos em seu banco de dados.
-A aplicação deverá apresentar um formulário no navegador solicitando o nome do produto, a categoria, o preço e a quantidade em estoque. Depois do envio, o PHP deverá receber essas informações, validar os dados e, somente quando estiverem corretos, gravá-los na tabela de produtos.
-O nome e a categoria são obrigatórios e não poderão ser armazenados vazios. O preço deverá ser maior que zero e a quantidade em estoque não poderá ser negativa. Caso alguma dessas regras não seja atendida, o sistema deverá informar ao usuário quais dados estão inválidos e não deverá realizar a gravação no banco.
-Os valores já preenchidos no formulário deverão permanecer visíveis quando ocorrer algum erro de validação, evitando que o usuário precise digitar tudo novamente.
-Antes de salvar os dados, o sistema deverá remover espaços desnecessários dos textos e tratar adequadamente os valores numéricos.
-A conexão com o banco deverá ser feita utilizando PDO. A gravação deverá utilizar um comando INSERT com prepared statement e parâmetros nomeados, sem concatenar diretamente os valores recebidos pelo formulário dentro do comando SQL.
-Após uma gravação realizada com sucesso, o sistema deverá apresentar uma mensagem confirmando o cadastro do produto.
+Missão da Noite — Sistema de Inscrição para Eventos
+Contexto do desafio
+A empresa EventTech, especializada na organização de eventos de tecnologia, está desenvolvendo um sistema para cadastrar participantes em seus workshops.
+Atualmente, as inscrições são realizadas manualmente, o que provoca problemas como nomes não preenchidos, e-mails inválidos e informações incorretas.
+Você foi contratado como desenvolvedor PHP para construir a primeira versão do formulário de inscrição.
+Seu desafio será desenvolver uma aplicação que receba os dados do participante, valide as informações e apresente mensagens de erro ou sucesso, conforme o preenchimento realizado.
+Missão 1 — Construção do formulário
+Crie um arquivo chamado inscricao.php.
+Nesse arquivo, desenvolva uma página HTML que apresente o título "Inscrição — Workshop EventTech".
+O formulário deverá solicitar as seguintes informações:
+Campo
+Tipo de entrada
+Regra
+Nome completo
+Texto
+Obrigatório
+E-mail
+Texto
+Deve ter formato válido
+Idade
+Número
+Maior ou igual a 16 anos
+Cidade
+Texto
+Obrigatório
+Curso desejado
+Seleção (select)
+Deve escolher um curso
+O campo de curso deverá apresentar três opções: Desenvolvimento Web, Banco de Dados e Inteligência Artificial. Inclua uma opção inicial sem curso selecionado.
